@@ -132,11 +132,12 @@ def draw_score(score):
     )
     arena.blit(score_surface, score_rect)
 
+
 def draw_speed(speed):
     """Draw the current speed at the top right of the screen."""
     speed_surface = SMALL_FONT.render(f"Speed: {int(speed)}", True, SPEED_COLOR)
     speed_rect = speed_surface.get_rect(
-        center=(WIDTH / 2 + 290, HEIGHT / 30)
+        topright=(WIDTH - 10, 10)
     )
     arena.blit(speed_surface, speed_rect)
 
